@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "David Timothy",
+    "slug": "david-timothy-portfolio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#0A0B0D"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.davidtimothy.portfolio"
+    },
+    "android": {
+      "package": "com.davidtimothy.portfolio",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0B0D"
+      }
+    }
+  }
+}
