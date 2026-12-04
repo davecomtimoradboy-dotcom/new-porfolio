@@ -57,7 +57,7 @@ export default function App() {
  return <SafeAreaView style={s.safe}><ExpoStatusBar style="light" backgroundColor={C.bg}/>
   <View style={s.topBar}><Text style={s.logo}>DT<Text style={{color:C.lime}}>.</Text></Text><Text style={s.topLabel}>DAVID TIMOTHY / PORTFOLIO</Text></View>
   <ScrollView key={tab} style={s.scroll} contentContainerStyle={s.content} showsVerticalScrollIndicator={false}>
-   {tab==="Home"&&<Home go={setTab}/ >}{tab==="About"&&<About/>}{tab==="Work"&&<Work/>}{tab==="Contact"&&<Contact/>}
+   {tab==="Home"&&<Home go={setTab}/>}{tab==="About"&&<About/>}{tab==="Work"&&<Work/>}{tab==="Contact"&&<Contact/>}
    <Text style={s.copyright}>© {new Date().getFullYear()} DAVID TIMOTHY</Text>
   </ScrollView>
   <View style={s.tabBar}>{tabs.map(t=><Pressable key={t} onPress={()=>setTab(t)} style={s.tabItem}><Text style={[s.tabText,tab===t&&s.tabActive]}>{t.toUpperCase()}</Text>{tab===t&&<View style={s.tabIndicator}/>}</Pressable>)}</View>
